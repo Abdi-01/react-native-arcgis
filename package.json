@@ -1,5 +1,5 @@
 {
-  "name": "ReactArcGis",
+  "name": "reactarcgis",
   "version": "0.0.1",
   "private": true,
   "scripts": {
@@ -8,6 +8,14 @@
     "lint": "eslint .",
     "start": "react-native start",
     "test": "jest"
+  },
+  "codegenConfig": {
+    "name": "reactarcgis",
+    "type": "all",
+    "jsSrcsDir": "src/NativeSpecs",
+    "android": {
+      "javaPackageName": "com.reactarcgis"
+    }
   },
   "dependencies": {
     "@react-navigation/native": "^7.1.17",
